@@ -11,6 +11,8 @@ This source merge preserves the four deployed behaviors from `085d3c1b5fc9b011fb
 
 The ineffective `enableMkvProgressive` experiment is not carried. The new upstream webOS-25 MKV rule remains intact. These are source behaviors, **not** evidence of successful LG playback or production migration.
 
+From v12.3-xrl.3, Home also shows New Releases for unwatched movies with premiere dates in the last 60 days. The row uses the signed-in viewer's library access and watch state and is hidden when empty.
+
 ## Optional iPhone compatibility audio
 
 Set `XRL_JELLYFIN_HACKERY=1` when building to include **Compatibility: AAC Stereo** in the official Jellyfin iPhone app's title-page audio dropdown. Play or Resume with that choice requests HLS using the selected original track and keeps the video as a copy. The stock-server path requires remux permission, audio conversion permission where applicable, and an account with video encoding disabled. Choose an original track to use ordinary negotiation.
